@@ -7,6 +7,7 @@
     <title>User Management System</title>
 </head>
 <body>
+<p>Version 2 update</p>
     <h1>User Management System</h1>
 
     <?php if (isset($_SESSION['user'])): ?>
