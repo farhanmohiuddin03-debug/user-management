@@ -15,3 +15,5 @@
 2. Check `config.php`
 3. Start Apache and MySQL
 4. Open `http://localhost/user-management/`
+## Version 3
+Database storage implemented using MySQL.
